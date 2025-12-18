@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Tangub City Global College</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="color-scheme" content="light dark">
+    <noscript>
+        <style>
+            #loadingScreen, #loginPage { display: none !important; }
+            #mainWebsite { display: block !important; }
+        </style>
+    </noscript>
+</head>
+
+<body>
+
+<div id="loadingScreen" role="status" aria-live="polite">
+    <h2>Loading...</h2>
+    <div class="loading-bar" aria-hidden="true">
+        <div class="loading-progress"></div>
+    </div>
+</div>
+
+<div id="loginPage" aria-labelledby="loginTitle">
+    <div class="animated-background">
+        <div class="shape1"></div>
+        <div class="shape2"></div>
+        <div class="shape3"></div>
+    </div>
+    <div class="login-box">
+        <img src="tcgc_logo.jpg" alt="Tangub City Global College logo" class="logo">
+        <h2 id="loginTitle">Login</h2>
+
+        <form id="loginForm" autocomplete="on" novalidate>
+            <label for="username" class="visually-hidden">User ID</label>
+            <input id="username" name="username" placeholder="Enter ID" required>
+
+            <label for="password" class="visually-hidden">Password</label>
+            <input id="password" name="password" type="password" placeholder="Password" required>
+
+            <button type="submit" id="loginBtn">Access</button>
+        </form>
+
+        <p id="errorMsg" role="status" aria-live="assertive" class="error"></p>
+    </div>
+</div>
+
+<main id="mainWebsite" hidden>
+    <header>
+      
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="reflection.html">Reflection</a>
+        <a href="community.html">Community</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="ethics.html">Ethics</a>
+        <a href="faithtech.html">Faith & Tech</a>
+    </nav>
+
+    <section>
+        <h2>WELCOME!</h2>
+        <p>Use the navigation above to visit the pages.</p>
+    </section>
+
+    <footer>© BY CRAIG ANDREI B. FERNANDEZ || SEC-33 || BSCS-1</footer>
+</main>
+
+<script src="script.js" defer></script>
+
+</body>
+</html>
